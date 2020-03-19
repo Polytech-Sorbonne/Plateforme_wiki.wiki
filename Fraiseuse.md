@@ -14,5 +14,4 @@
 ## Calibration et lancement de l'usinage
 
 ## Références
-
-[1]: https://www.rolanddga.com/support/products/milling/modela-mdx-40-3d-milling-machine	"Support technique"
+[1]: https://www.rolanddga.com/support/products/milling/modela-mdx-40-3d-milling-machine "Support technique"
