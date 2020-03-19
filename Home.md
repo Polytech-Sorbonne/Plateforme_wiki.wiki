@@ -9,7 +9,7 @@
 ### Prototypage mécanique
 * Imprimantes 3D
 * Fraiseuse à commande numérique :
-[tuto](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse)
+[[Fraiseuse CN]](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse-CN)
 
 
 ## Plateforme robotique
