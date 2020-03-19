@@ -4,6 +4,7 @@
 
 ### Prototypage électronique
 * Graveuse Circuit Imprimé
+* Postes de soudure
 
 ### Prototypage mécanique
 * Imprimantes 3D
