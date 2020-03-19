@@ -3,7 +3,7 @@
 ## Outils
 * Fraiseuse Roland Modela MDX-40 : [support technique](https://www.rolanddga.com/support/products/milling/modela-mdx-40-3d-milling-machine)
 * Logiciel Modela Player : programmation des trajectoires d'usinage
-* Logiciel *toto* : déplacement manuel de la machine, calibration
+* Logiciel VPanel : déplacement manuel de la machine, calibration
 
 ## Sécurité
 
