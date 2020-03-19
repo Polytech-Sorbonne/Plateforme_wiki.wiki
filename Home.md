@@ -7,7 +7,7 @@
 * Postes de soudure
 
 ### Prototypage mécanique
-* Imprimantes 3D
+* Imprimantes 3D [[Imprimantes 3D]](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Imprimantes-3D)
 * Fraiseuse à commande numérique
 [[Fraiseuse CN]](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse-CN)
 
