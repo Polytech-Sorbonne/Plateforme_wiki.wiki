@@ -11,7 +11,6 @@
 * Fraiseuse à commande numérique :
 [tuto](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse)
 
-***
 
 ## Plateforme robotique
 
