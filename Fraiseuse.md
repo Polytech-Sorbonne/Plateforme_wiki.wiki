@@ -5,6 +5,7 @@
 * Fraiseuse Roland Modela MDX-40 [[1]]
 * Logiciel Modela Player [[2]] : programmation des trajectoires d'usinage
 * Logiciel VPanel : déplacement manuel de la machine, calibration
+* Fraises : ∅6, ∅4, ∅3, ∅2, ∅1
 
 ## Sécurité
 
@@ -12,9 +13,23 @@
 
 ## Programmation des trajectoires
 
+La programmation des trajectoires est réalisée avec le logiciel Modela Player [[2]].
+
 ### Importation du modèle 3D
 
-* Formats de fichiers 
+* Formats de fichiers : IGES, STL et DXF
+* Recalage du modèle avec le repère de la machine
+* etc.
+
+### Configuration du brut
+
+Le brut a des dimensions plus importantes que l'enveloppe extérieure du modèle 3D, il faut spécifier les dimensions de ce brut pour que la machine usine les surépaisseurs.
+
+### Programmation des différentes phases d'usinage
+
+
+
+### Visualisation de la trajectoire
 
 
 
@@ -23,8 +38,12 @@
 
 
 
+## Cas d'application
+
 
 
 [1]: https://www.rolanddga.com/support/products/milling/modela-mdx-40-3d-milling-machine	"Modela MDX-40 - Support technique"
 [2]: https://www.rolanddga.com/support/products/software/modela-player-4	"Modela Player 4 - Support technique "
+
+
 
