@@ -2,7 +2,7 @@
 
 ## Outils
 
-* Fraiseuse Roland Modela MDX-40 [1][[1]]
+* Fraiseuse Roland Modela MDX-40 [[1]]
 * Logiciel Modela Player : programmation des trajectoires d'usinage
 * Logiciel VPanel : déplacement manuel de la machine, calibration
 
