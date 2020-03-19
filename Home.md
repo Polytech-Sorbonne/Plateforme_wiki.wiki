@@ -11,12 +11,15 @@
 * Fraiseuse à commande numérique :
 [tuto](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse)
 
+***
+
 ## Plateforme robotique
-* Robots manipulateurs
+
+### Robots manipulateurs
 - FANUC LR Mate 200iD/4s
 - Universal Robots UR3e
 - Baxter
 
-* Robots mobiles
+### Robots mobiles
 - Minilabs
 - Pioneer
