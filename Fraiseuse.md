@@ -34,9 +34,21 @@ Le brut a des dimensions plus importantes que l'enveloppe extérieure du modèle
 
 
 
-## Calibration et lancement de l'usinage
+## Lancement de l'usinage
 
+### Mise en place du brut dans la machine
 
+Ajouter une image/photo.
+
+### Repère du brut
+
+Le repère d'usinage est réalisée avec le logiciel VPanel.
+
+1. Axe Z
+
+Utilisation du palpeur.
+
+2. Axes X et Y
 
 ## Cas d'application
 
