@@ -52,7 +52,7 @@ Utilisation du palpeur.
 
 ### Lancement de l'usinage
 
-> :warning: Garder bien la main sur l'arrêt d'urgence lors de la première passe pour vérifier que l'opération se déroule bien.
+> :warning: Garder bien la main sur l'**arrêt d'urgence** lors de la première passe pour vérifier que l'opération se déroule bien.
 
 ## Cas d'application
 
