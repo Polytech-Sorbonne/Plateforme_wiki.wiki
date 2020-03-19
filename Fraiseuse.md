@@ -50,6 +50,10 @@ Utilisation du palpeur.
 
 2. Axes X et Y
 
+### Lancement de l'usinage
+
+> **Attention** : Garder bien la main sur l'arrêt d'urgence lors de la première passe pour vérifier que l'opération se déroule bien.
+
 ## Cas d'application
 
 
