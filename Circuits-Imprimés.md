@@ -3,5 +3,5 @@
 1. [Base](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/BASE-CI)
 2. [ALTIUM](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/ALTIUM)
 3. [KICAD](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/KICAD)
-4. [Fichiers GERBER](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Soudage)
+4. [Fichiers GERBER](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fichiers-GERBER)
 5. [Soudage](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Soudage)
