@@ -9,6 +9,9 @@ Dans Pcbnew
 Dessous.Cu, Contours.CI 
 ### Doubles Faces, traversant
 Dessus.Cu, Dessous.Cu, Contours.CI 
+### Simple Face, CMS
+Dessus.Cu, Contours.CI 
+### Etc..
 
 Puis cliquer sur le bouton Tracer
 ![Gerber kicad](https://user-images.githubusercontent.com/47887233/77167252-f2999e00-6ab5-11ea-9c05-6d74d0852efa.jpg)
