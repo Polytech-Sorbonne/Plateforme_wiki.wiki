@@ -5,12 +5,13 @@
 Dans Pcbnew
 -> Fichier
 -> Tracer
-# Simple Face, traversant
+### Simple Face, traversant
 Dessous.Cu, Contours.CI 
-# Doubles Faces, traversant
+### Doubles Faces, traversant
 Dessus.Cu, Dessous.Cu, Contours.CI 
+
 Puis cliquer sur le bouton Tracer
-![](https://user-images.githubusercontent.com/47887233/77167252-f2999e00-6ab5-11ea-9c05-6d74d0852efa.jpg)
+https://github.com/Polytech-Sorbonne/Plateforme_wiki/issues/1#issue-585065265
 
 Puis cliquer sur le bouton Créer Fichier de percage
-
+https://github.com/Polytech-Sorbonne/Plateforme_wiki/issues/2#issue-585703219
