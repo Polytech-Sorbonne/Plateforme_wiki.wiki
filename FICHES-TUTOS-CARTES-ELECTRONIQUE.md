@@ -3,5 +3,7 @@
 ## ARDUINO
 [UNO](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 ## RAPSBERRY
+[PI3 B+](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3B-)
+
 ## NUCLEO 
 [L432KC](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Nucleo-L432KC)
