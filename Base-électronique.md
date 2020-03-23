@@ -1,6 +1,6 @@
 # Base électronique
 
-[Cours elec](http://les-electroniciens.com/cours-d-electronique)
+[Tutos elec](http://les-electroniciens.com/cours-d-electronique)
 
 [Vidéos Peronnin](https://www.youtube.com/channel/UCe3v5cVACw-5BKQOcwUaM8w)
 
