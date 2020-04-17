@@ -1,5 +1,7 @@
 # Plateforme de Polytech Sorbonne
 
+## Plateforme robotique
+
 ## Moyens de fabrication
 
 ### Prototypage électronique
