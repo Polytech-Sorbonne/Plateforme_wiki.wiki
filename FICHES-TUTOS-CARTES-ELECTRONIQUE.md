@@ -6,11 +6,11 @@
 [MICRO](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [MINI](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 ## RAPSBERRY
-[PI0](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3B-)
-[PI1](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3B-)
-[PI2](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3B-)
-[PI3](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3B-)
-[PI4](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI4B)
+[PI0](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI0)
+[PI1](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI1)
+[PI2](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI2)
+[PI3](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3)
+[PI4](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI4)
 
 ## NUCLEO 
 [L432KC](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Nucleo-L432KC)
