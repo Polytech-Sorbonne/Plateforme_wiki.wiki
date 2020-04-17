@@ -6,6 +6,7 @@
 [MICRO](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [MINI](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 ## RAPSBERRY
+[Généralités ](https://fr.wikipedia.org/wiki/Raspberry_Pi)
 [PI0](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI0)
 [PI1](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI1)
 [PI2](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI2)
