@@ -11,6 +11,7 @@
 [PI2](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI2)
 [PI3](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI3)
 [PI4](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI4)
+[PI_COMPUTE](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI_COMPUTE)
 
 ## NUCLEO 
 [L432KC](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Nucleo-L432KC)
