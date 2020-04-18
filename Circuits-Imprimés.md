@@ -5,3 +5,4 @@
 3. [KICAD](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/KICAD)
 4. [Fichiers GERBER](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fichiers-GERBER)
 5. [Soudage](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Soudage)
+1. [Desoudage](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Desoudage)
