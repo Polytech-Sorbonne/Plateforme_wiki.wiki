@@ -11,3 +11,5 @@
 1. [Imprimantes 3D](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Imprimantes-3D)
 2. [Fraiseuse CN](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse-CN)
 
+#### Projets
+1. [Projets-Polytech](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Projets-Polytech)
