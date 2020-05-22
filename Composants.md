@@ -13,6 +13,7 @@
 1. précision
 1. valeur standard
 1. boitiers
+1. [durée de vie](https://www.electronicproducts.com/aluminum_electrolytic_capacitor_life_calculator.aspx#)
 
 ### Self
 1. Techno
