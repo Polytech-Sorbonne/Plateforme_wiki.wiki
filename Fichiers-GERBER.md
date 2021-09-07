@@ -14,4 +14,4 @@ Il y en a généralement:
 
 ALTIUM-GERBER
 
-EasyEDA
+[EasyEDA](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/EasyEDAGERBER)
