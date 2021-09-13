@@ -3,7 +3,7 @@
 ## CAO
 ### Kicad
 ### Altium
-### Fritzing
+
 
 ## SIMULATIONS
 ### Pspice
