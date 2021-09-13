@@ -3,6 +3,7 @@
 ## CAO
 ### Kicad
 ### Altium
+### EasyEDA
 
 
 ## SIMULATIONS
