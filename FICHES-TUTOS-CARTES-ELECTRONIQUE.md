@@ -5,6 +5,8 @@
 [MEGA](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [MICRO](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [MINI](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
+[BLE33SENSE](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/BLE33sense)
+
 ## RAPSBERRY
 [Généralités ](https://fr.wikipedia.org/wiki/Raspberry_Pi)
 [PI0](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/PI0)
