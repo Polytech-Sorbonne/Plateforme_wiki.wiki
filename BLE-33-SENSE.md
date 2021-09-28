@@ -3,5 +3,5 @@
 
 # Astuces
 
-pour utiliser le port série en communication il faut réaliser une manip car lors de la programmation de la carte le port est changé. 
+Pour utiliser le port série en communication il faut réaliser une manip car lors de la programmation de la carte le port est changé. 
 Il faut donc le revalidé dans outils/Port pour pouvoir utiliser le moniteur série dans Arduino IDE
