@@ -18,3 +18,6 @@
 
 ## NUCLEO 
 [L432KC](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Nucleo-L432KC)
+
+## Wizol
+[Test Arduino](https://github.com/agrimagsrl/ArduinoWisol)
