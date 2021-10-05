@@ -7,3 +7,5 @@
 Il faut donc le revalidé dans outils/Port pour pouvoir utiliser le moniteur série dans Arduino IDE.
 
 2. Pour utiliser les pins RX et TX avec une carte extérieur (type Wizol) il faut utiliser l'objet SERIAL1 a la place de SERIAL (qui lui vas vers l'USB)
+
+3. Exemple d'appli sur téléphone, installer la librairie Arduino_ScienceJournal dans Arduino IDE. Puis l'appli arduino science journal sur le playstore. Televersé le programme Nano33BLESenseFirmware. Lancé l'appli avec le bluetooth et choisir capteur et choisir l'arduino detecter dans les parametre
