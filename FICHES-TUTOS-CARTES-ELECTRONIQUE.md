@@ -6,6 +6,7 @@
 [MICRO](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [MINI](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Arduino-UNO)
 [BLE33SENSE](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/BLE-33-SENSE)
+[MKR FOX 1200](https://github.com/agrimagsrl/MKR FOX 1200)
 
 ## RAPSBERRY
 [Généralités ](https://fr.wikipedia.org/wiki/Raspberry_Pi)
