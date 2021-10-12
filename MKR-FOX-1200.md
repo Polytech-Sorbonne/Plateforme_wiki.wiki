@@ -1,0 +1,1 @@
+[GETIING STARTED](https://www.arduino.cc/en/Guide/MKRFox1200)
