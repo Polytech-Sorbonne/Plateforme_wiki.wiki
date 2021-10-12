@@ -1,6 +1,6 @@
 [Home](https://store.arduino.cc/products/arduino-nano-33-ble-sense)   
 [GettingStarted](https://www.arduino.cc/en/Guide/NANO33BLESense)   
-[PINMAP](https://github.com/Polytech-Sorbonne/Plateforme_wiki/blob/master/Pinout-NANOsense_latest.pdf)   
+[Pinout-NANOsense_latest.pdf](https://github.com/Polytech-Sorbonne/Plateforme_wiki/blob/master/Pinout-NANOsense_latest.pdf)   
 
 # Astuces
 
