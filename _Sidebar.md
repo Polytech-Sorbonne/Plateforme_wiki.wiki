@@ -16,4 +16,4 @@
 1. [Projets-Polytech](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Projets-Polytech)
 
 ### test
-1. [Test](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/test)
+1. [Test](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/test/test)
