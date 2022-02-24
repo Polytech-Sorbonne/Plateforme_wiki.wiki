@@ -9,7 +9,7 @@
 ### [NGspice](https://www.kicad.org/discover/spice/)
 
 ## VHDL
-### [Quartus/Intel](https://www.intel.fr/content/www/fr/fr/programmable/downloads/download-center.html)
+### [Quartus/Intel](https://www.intel.com/content/www/us/en/software/programmable/quartus-prime/overview.html)
 ### [Vivado/Xilinx](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools.html)
 
 ## AUTRES
