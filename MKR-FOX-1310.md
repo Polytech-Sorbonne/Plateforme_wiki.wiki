@@ -1,0 +1,1 @@
+https://docs.arduino.cc/hardware/mkr-wan-1310
