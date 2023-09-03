@@ -24,7 +24,6 @@ Attention la puissance dissipé est convertie en chaleur, si la valeur max est m
 1. [durée de vie](https://www.electronicproducts.com/aluminum_electrolytic_capacitor_life_calculator.aspx#)
 
 ### [Self](https://fr.wikipedia.org/wiki/Bobine_(%C3%A9lectricit%C3%A9))
-s
 
 ## Semi-conducteur
 1. [Diodes](https://fr.wikipedia.org/wiki/Diode)
@@ -34,9 +33,9 @@ s
 1. [Leds](https://fr.wikipedia.org/wiki/Diode_%C3%A9lectroluminescente)
 * Visible
 * IR
-1. [photodiodes](https://fr.wikipedia.org/wiki/Photodiode)
-1. Phorotransistors
-1.[ Photoresistance](https://fr.wikipedia.org/wiki/Photor%C3%A9sistance)
+1. [Photodiodes](https://fr.wikipedia.org/wiki/Photodiode)
+1. Phorotransistors (voir photodiodes)
+1. [Photoresistance](https://fr.wikipedia.org/wiki/Photor%C3%A9sistance)
 1. [Optocoupleurs](https://fr.wikipedia.org/wiki/Photocoupleur)
 
 
