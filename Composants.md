@@ -21,7 +21,6 @@ Attention la puissance dissipé est convertie en chaleur, si la valeur max est m
  
 
 ### [Condensateurs](https://fr.wikipedia.org/wiki/Condensateur)
-1. [durée de vie](https://www.electronicproducts.com/aluminum_electrolytic_capacitor_life_calculator.aspx#)
 
 ### [Self](https://fr.wikipedia.org/wiki/Bobine_(%C3%A9lectricit%C3%A9))
 
