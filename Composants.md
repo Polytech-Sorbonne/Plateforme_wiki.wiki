@@ -31,8 +31,6 @@ Attention la puissance dissipé est convertie en chaleur, si la valeur max est m
 
 ## Optiques
 1. [Leds](https://fr.wikipedia.org/wiki/Diode_%C3%A9lectroluminescente)
-* Visible
-* IR
 1. [Photodiodes](https://fr.wikipedia.org/wiki/Photodiode)
 1. Phorotransistors (voir photodiodes)
 1. [Photoresistance](https://fr.wikipedia.org/wiki/Photor%C3%A9sistance)
