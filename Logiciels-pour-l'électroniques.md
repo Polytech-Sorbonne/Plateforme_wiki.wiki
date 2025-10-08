@@ -7,6 +7,7 @@
 
 ## SIMULATIONS
 ### [NGspice](https://www.kicad.org/discover/spice/)
+### [Arduino](https://youtu.be/FFQk0DiTtPE?si=sypXTYLab_iomTrL)
 
 ## VHDL
 ### [Quartus/Intel](https://www.intel.com/content/www/us/en/software/programmable/quartus-prime/overview.html)
