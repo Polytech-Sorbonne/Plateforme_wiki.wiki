@@ -11,6 +11,7 @@
 #### Prototypage mécanique
 1. [Imprimantes 3D](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Imprimantes-3D)
 2. [Fraiseuse CN](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Fraiseuse-CN)
+3. [Graveuse Laser](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Graveuse-Laser)
 
 #### Projets
 1. [Projets-Polytech](https://github.com/Polytech-Sorbonne/Plateforme_wiki/wiki/Projets-Polytech)
